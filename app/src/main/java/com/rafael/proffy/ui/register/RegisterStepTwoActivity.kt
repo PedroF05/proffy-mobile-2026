@@ -4,7 +4,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.res.ColorStateList
 import android.os.Bundle
-import android.util.Patterns
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
@@ -14,6 +13,7 @@ import androidx.core.widget.addTextChangedListener
 import com.rafael.proffy.R
 import com.rafael.proffy.databinding.ActivityRegisterStepTwoBinding
 import com.rafael.proffy.ui.finallyComponent.FinallyActivity
+import com.rafael.proffy.utils.EmailValidator
 import org.intellij.lang.annotations.Pattern
 
 class RegisterStepTwoActivity : AppCompatActivity() {
@@ -89,7 +89,7 @@ class RegisterStepTwoActivity : AppCompatActivity() {
         val email = binding.textInputEditEmail.text.toString()
         val password = binding.textInputEditPassword.text.toString()
 
-        if (isValidEmail(email) && password.length > 4) {
+        if (EmailValidator.isValid(email) && password.length > 4) {
             //val intent = Intent(this, RegisterStepTwoActivity::class.java)
             //startActivity(intent)
         } else {
@@ -98,10 +98,6 @@ class RegisterStepTwoActivity : AppCompatActivity() {
         }
 
     }
-    private fun isValidEmail(email: String): Boolean {
-        return email.isNotEmpty() && Patterns.EMAIL_ADDRESS.matcher(email).matches()
-    }
-
     private fun sendDoneRegister() {
         val intent = Intent(this, FinallyActivity::class.java)
         intent.putExtra("textViewTitleFinally", "Cadastro\nconcluído!")

@@ -2,4 +2,28 @@
     <string name="app_name">Proffy</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="forgot_password_intro_description">Proffy, sua plataforma de estudos online.</string>
+    <string name="forgot_password_back_description">Voltar para a tela de login</string>
+    <string name="forgot_password_title">Esqueceu sua senha?</string>
+    <string name="forgot_password_subtitle">Não esquenta,\nvamos dar um jeito nisso.</string>
+    <string name="forgot_password_email_hint">E-mail</string>
+    <string name="forgot_password_email_required">Informe o seu e-mail.</string>
+    <string name="forgot_password_email_invalid">Digite um e-mail válido.</string>
+    <string name="forgot_password_button_disabled">Entrar</string>
+    <string name="forgot_password_button_send">Enviar</string>
+    <string name="forgot_password_done_title">Redefinição\nenviada!</string>
+    <string name="forgot_password_done_subtitle">Boa, agora é só checar o e-mail que foi\nenviado para você redefinir sua senha\ne aproveitar os estudos.</string>
+    <string name="forgot_password_done_button">Voltar ao login</string>
+
+    <string name="home_user_name">Pedro Henrique</string>
+    <string name="home_profile_description">Foto de perfil</string>
+    <string name="home_logout_description">Sair da conta</string>
+    <string name="home_illustration_description">Ilustração de três pessoas estudando e ensinando em um ambiente digital</string>
+    <string name="home_greeting">Seja bem-vindo.</string>
+    <string name="home_question">O que deseja fazer?</string>
+    <string name="home_card_study">Estudar</string>
+    <string name="home_card_teach">Dar aulas</string>
+    <string name="home_card_teach_soon">Em breve você poderá dar aulas por aqui.</string>
+    <string name="home_total_connections">Total de 285 conexões\njá realizadas</string>
 </resources>
